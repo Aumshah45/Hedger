@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: numera
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: singapore          # closest Render region to India
+    healthCheckPath: /
+    autoDeploy: true
