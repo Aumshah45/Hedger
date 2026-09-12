@@ -20,7 +20,9 @@ venv/
 .env
 .DS_Store
 
-# Editor / tooling local config
+# Editor / tooling local configs
 .claude/
 .vscode/
 .idea/
+
+OVERVIEW.md
